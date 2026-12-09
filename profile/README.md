@@ -7,6 +7,4 @@
 - https://play.google.com/store/apps/details?id=com.stopwatchgames.fasteroid
 
 ### In production
-- The Keyhole
-- The Threatre
 - Terrific Traffic 
